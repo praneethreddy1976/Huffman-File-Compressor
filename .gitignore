@@ -1,0 +1,23 @@
+# Build folder
+build/
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Binary files
+*.bin
+
+# Output files
+decompressed.txt
+final_output.txt
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
