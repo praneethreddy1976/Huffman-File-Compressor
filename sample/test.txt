@@ -1,0 +1,9 @@
+This is a test file for the Huffman file compressor project.
+It will be used to verify that the compression and decompression algorithms are working correctly.
+The algorithm should be able to compress this text into a smaller binary representation,
+and then successfully decompress it back to the exact same text without losing any information.
+Let's add some more repetitive text to make sure compression is actually effective.
+repetitive repetitive repetitive repetitive repetitive repetitive repetitive repetitive
+test test test test test test test test test test
+A B C D E F G A B C D E F G A B C D E F G
+1234567890 1234567890 1234567890
